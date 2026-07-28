@@ -1,4 +1,3 @@
-```markdown id="x9k2md"
 # 👋 Hola, soy Israel Méndez
 
 Soy **Ingeniero Civil Industrial** con **Minor en Data Science** de la Universidad Católica del Norte, apasionado por transformar datos en soluciones que generen impacto en la toma de decisiones y la mejora de procesos.
@@ -66,8 +65,7 @@ Cada proyecto refleja mi interés por utilizar los datos como una herramienta pa
 Siempre estoy abierto a colaborar, aprender nuevas tecnologías y participar en proyectos desafiantes relacionados con datos, analítica e inteligencia artificial.
 
 - 💼 LinkedIn: [Tu LinkedIn](https://linkedin.com/in/tu-perfil)
-- 📧 Email: tu_correo@ejemplo.com
-```
+- 📧 Email: imendezcaneo@gmail.com
 
 <!--
 **Isrvelmz/Isrvelmz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
