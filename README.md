@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hola, Soy Israel Méndez👋
+
+Soy Ingeniero Civil Industrial con Minor en Data Science de la Universidad Católica del Norte
+
+Actualmente me desempeño como Gestor de Proyectos y Servicios, liderando proyectos de implementación tecnológica
 
 <!--
 **Isrvelmz/Isrvelmz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
